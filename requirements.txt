@@ -1,0 +1,7 @@
+# Versions of the tested environment (Python 3.13.13, macOS arm64). Install: python -m pip install -r requirements.txt
+numpy==2.5.4
+scipy==1.18.1
+h5py==3.16.0
+mpmath==1.3.0
+ngsolve==6.2.2608
+netgen-mesher==6.2.2608

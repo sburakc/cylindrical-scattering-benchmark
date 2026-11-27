@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or the data, please cite the article below."
+title: "cylscat: a cross-verified, error-budgeted benchmark for two-dimensional electromagnetic scattering by obstacles with corners and cavities"
+type: software
+authors:
+  - family-names: "Celik"
+    given-names: "Suleyman Burak"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/sburakc/cylindrical-scattering-benchmark"
+date-released: "2026-11-27"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24581419"
+    description: "cylscat core benchmark set v1.0 (data, CC BY 4.0)"
+  - type: doi
+    value: "10.5281/zenodo.24581421"
+    description: "cylscat ML set v1.0 (data, CC BY 4.0)"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Celik"
+      given-names: "Suleyman Burak"
+  title: "cylscat: a cross-verified, error-budgeted benchmark for two-dimensional electromagnetic scattering by obstacles with corners and cavities"
+  journal: "Computer Physics Communications"
+  status: submitted

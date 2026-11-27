@@ -1,0 +1,650 @@
+{
+ "version": "ml-fem-margin-v1",
+ "date": "2026-11-26",
+ "source": "data/v1.0/cases.jsonl",
+ "source_sha256": "393e6af44e45991fa18dd014d0f46e89ba7b33a7a031fe9a50e762e550e3674f",
+ "source_case": 2156,
+ "description": "margin of the FEM reduced settings that are not run in the ML cases (weak PML; half spline nodes on a Fourier curve): the worst value measured in the core set at the same ka. ka = 40: the larger of ka = 30 and 50. 'general' is used for the tier assignment; 'family' is only recorded.",
+ "combination": "delta_F = max(measured p-1, pml margin, [Fourier: geo margin])  (same as the definition of delta_F in the core set: the largest difference to the reduced settings)",
+ "general": {
+  "5": {
+   "pml": {
+    "far": 5.3467120229555845e-08,
+    "near": 1.554271985024381e-06,
+    "current": {
+     "full": 1.7433339581215857e-06,
+     "outside_corners": 7.098744885107159e-05,
+     "weighted": 4.870515886419912e-05
+    },
+    "n": 154
+   },
+   "geo": {
+    "far": 2.563641894502899e-10,
+    "near": 2.68461755646318e-10,
+    "current": {
+     "full": 1.4534017894881344e-08,
+     "outside_corners": null,
+     "weighted": null
+    },
+    "n": 44
+   },
+   "source_ka": [
+    5.0
+   ]
+  },
+  "10": {
+   "pml": {
+    "far": 3.571771127182208e-08,
+    "near": 4.4242384120914564e-07,
+    "current": {
+     "full": 1.0876321456732008e-06,
+     "outside_corners": 2.6729746736447753e-05,
+     "weighted": 1.5306129216901348e-05
+    },
+    "n": 154
+   },
+   "geo": {
+    "far": 9.128941900977401e-10,
+    "near": 9.13247402846609e-10,
+    "current": {
+     "full": 1.654793823579759e-08,
+     "outside_corners": null,
+     "weighted": null
+    },
+    "n": 44
+   },
+   "source_ka": [
+    10.0
+   ]
+  },
+  "20": {
+   "pml": {
+    "far": 2.305798224588585e-08,
+    "near": 3.8484625048893845e-07,
+    "current": {
+     "full": 1.0383833427147594e-06,
+     "outside_corners": 7.963648940194938e-05,
+     "weighted": 5.5438382567627995e-05
+    },
+    "n": 154
+   },
+   "geo": {
+    "far": 2.2266953001292643e-09,
+    "near": 2.211328949480689e-09,
+    "current": {
+     "full": 1.8438287185234897e-08,
+     "outside_corners": null,
+     "weighted": null
+    },
+    "n": 44
+   },
+   "source_ka": [
+    20.0
+   ]
+  },
+  "40": {
+   "pml": {
+    "far": 1.249962260399042e-07,
+    "near": 2.0216311538625102e-07,
+    "current": {
+     "full": 2.7197509125779274e-07,
+     "outside_corners": 1.3397964422704915e-05,
+     "weighted": 6.8747971237168555e-06
+    },
+    "n": 308
+   },
+   "geo": {
+    "far": 3.6709530564951563e-09,
+    "near": 3.5491773201739387e-09,
+    "current": {
+     "full": 1.9935001196751357e-08,
+     "outside_corners": null,
+     "weighted": null
+    },
+    "n": 88
+   },
+   "source_ka": [
+    30.0,
+    50.0
+   ]
+  }
+ },
+ "family": {
+  "5": {
+   "TM|smooth": {
+    "pml": {
+     "far": 2.8115683317784608e-11,
+     "near": 4.4719610502198866e-11,
+     "current": {
+      "full": 2.1144367275302386e-09,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 25
+    },
+    "geo": {
+     "far": 2.3902106492045336e-10,
+     "near": 2.377936046883518e-10,
+     "current": {
+      "full": 1.4534017894881344e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 22
+    }
+   },
+   "TM|polygon": {
+    "pml": {
+     "far": 1.5380196743478096e-08,
+     "near": 1.533986848752355e-08,
+     "current": {
+      "full": null,
+      "outside_corners": 3.5368969952413416e-05,
+      "weighted": 3.1448659546200574e-05
+     },
+     "n": 40
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TM|cavity": {
+    "pml": {
+     "far": 1.2587887762463138e-08,
+     "near": 1.5575695619362708e-07,
+     "current": {
+      "full": null,
+      "outside_corners": 7.098744885107159e-05,
+      "weighted": 4.870515886419912e-05
+     },
+     "n": 12
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|smooth": {
+    "pml": {
+     "far": 2.7767025121636473e-11,
+     "near": 4.3400958715093876e-11,
+     "current": {
+      "full": 2.2181246980420128e-11,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 25
+    },
+    "geo": {
+     "far": 2.563641894502899e-10,
+     "near": 2.68461755646318e-10,
+     "current": {
+      "full": 3.204312367079837e-10,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 22
+    }
+   },
+   "TE|polygon": {
+    "pml": {
+     "far": 1.7334370863547278e-08,
+     "near": 1.8230451708024322e-08,
+     "current": {
+      "full": 1.7433339581215857e-06,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 40
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|cavity": {
+    "pml": {
+     "far": 5.3467120229555845e-08,
+     "near": 1.554271985024381e-06,
+     "current": {
+      "full": 1.3103254176306886e-06,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 12
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   }
+  },
+  "10": {
+   "TM|smooth": {
+    "pml": {
+     "far": 6.56508093462134e-11,
+     "near": 9.413451892061599e-11,
+     "current": {
+      "full": 2.108487038417454e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 25
+    },
+    "geo": {
+     "far": 5.479231744359253e-10,
+     "near": 5.422499247404812e-10,
+     "current": {
+      "full": 1.654793823579759e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 22
+    }
+   },
+   "TM|polygon": {
+    "pml": {
+     "far": 2.3112716002898784e-08,
+     "near": 2.494565449642984e-08,
+     "current": {
+      "full": null,
+      "outside_corners": 2.6729746736447753e-05,
+      "weighted": 1.5306129216901348e-05
+     },
+     "n": 40
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TM|cavity": {
+    "pml": {
+     "far": 3.2116067423594853e-09,
+     "near": 3.4184156007872064e-07,
+     "current": {
+      "full": null,
+      "outside_corners": 1.2932094261044346e-05,
+      "weighted": 8.599601722942018e-06
+     },
+     "n": 12
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|smooth": {
+    "pml": {
+     "far": 1.3134222666527018e-10,
+     "near": 5.391754159303565e-10,
+     "current": {
+      "full": 2.8041139761066047e-10,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 25
+    },
+    "geo": {
+     "far": 9.128941900977401e-10,
+     "near": 9.13247402846609e-10,
+     "current": {
+      "full": 1.0116707527209733e-09,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 22
+    }
+   },
+   "TE|polygon": {
+    "pml": {
+     "far": 3.571771127182208e-08,
+     "near": 3.721067898179686e-08,
+     "current": {
+      "full": 1.0876321456732008e-06,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 40
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|cavity": {
+    "pml": {
+     "far": 7.782363181999421e-09,
+     "near": 4.4242384120914564e-07,
+     "current": {
+      "full": 4.613126263432518e-07,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 12
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   }
+  },
+  "20": {
+   "TM|smooth": {
+    "pml": {
+     "far": 8.980735519075782e-10,
+     "near": 1.1346920705519996e-09,
+     "current": {
+      "full": 1.155356331013088e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 25
+    },
+    "geo": {
+     "far": 1.1495493958644409e-09,
+     "near": 1.1247839370388196e-09,
+     "current": {
+      "full": 1.8438287185234897e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 22
+    }
+   },
+   "TM|polygon": {
+    "pml": {
+     "far": 1.1300000703073687e-09,
+     "near": 4.714248253930839e-09,
+     "current": {
+      "full": null,
+      "outside_corners": 7.963648940194938e-05,
+      "weighted": 5.5438382567627995e-05
+     },
+     "n": 40
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TM|cavity": {
+    "pml": {
+     "far": 2.2833751221278898e-08,
+     "near": 3.8484625048893845e-07,
+     "current": {
+      "full": null,
+      "outside_corners": 1.7134878940834884e-05,
+      "weighted": 8.806986702729496e-06
+     },
+     "n": 12
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|smooth": {
+    "pml": {
+     "far": 9.076910000162411e-10,
+     "near": 1.3397888590831589e-09,
+     "current": {
+      "full": 7.954831998890503e-10,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 25
+    },
+    "geo": {
+     "far": 2.2266953001292643e-09,
+     "near": 2.211328949480689e-09,
+     "current": {
+      "full": 2.3876260667302456e-09,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 22
+    }
+   },
+   "TE|polygon": {
+    "pml": {
+     "far": 1.5527225404809101e-09,
+     "near": 1.9832765384251384e-09,
+     "current": {
+      "full": 2.4378951094284985e-07,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 40
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|cavity": {
+    "pml": {
+     "far": 2.305798224588585e-08,
+     "near": 2.1451571303576224e-07,
+     "current": {
+      "full": 1.0383833427147594e-06,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 12
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   }
+  },
+  "40": {
+   "TM|smooth": {
+    "pml": {
+     "far": 9.578262365843689e-08,
+     "near": 1.208879370702781e-07,
+     "current": {
+      "full": 3.9214718321302315e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 50
+    },
+    "geo": {
+     "far": 2.4932168013441098e-09,
+     "near": 2.3207101234938137e-09,
+     "current": {
+      "full": 1.9935001196751357e-08,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 44
+    }
+   },
+   "TM|polygon": {
+    "pml": {
+     "far": 8.759299720749513e-08,
+     "near": 1.273943876815223e-07,
+     "current": {
+      "full": null,
+      "outside_corners": 1.0435331743647526e-05,
+      "weighted": 6.8747971237168555e-06
+     },
+     "n": 80
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TM|cavity": {
+    "pml": {
+     "far": 6.843352898959485e-08,
+     "near": 1.0629836714155555e-07,
+     "current": {
+      "full": null,
+      "outside_corners": 1.3397964422704915e-05,
+      "weighted": 3.493605538047441e-06
+     },
+     "n": 24
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|smooth": {
+    "pml": {
+     "far": 1.249962260399042e-07,
+     "near": 2.0216311538625102e-07,
+     "current": {
+      "full": 1.126748988766838e-07,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 50
+    },
+    "geo": {
+     "far": 3.6709530564951563e-09,
+     "near": 3.5491773201739387e-09,
+     "current": {
+      "full": 3.582892213700518e-09,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 44
+    }
+   },
+   "TE|polygon": {
+    "pml": {
+     "far": 8.707890305790123e-08,
+     "near": 1.348282442912663e-07,
+     "current": {
+      "full": 1.2873683978422945e-07,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 80
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   },
+   "TE|cavity": {
+    "pml": {
+     "far": 9.027936386017786e-08,
+     "near": 1.4422904763592264e-07,
+     "current": {
+      "full": 2.7197509125779274e-07,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 24
+    },
+    "geo": {
+     "far": null,
+     "near": null,
+     "current": {
+      "full": null,
+      "outside_corners": null,
+      "weighted": null
+     },
+     "n": 0
+    }
+   }
+  }
+ }
+}

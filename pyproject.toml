@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cylscat"
+version = "1.0.0"
+description = "A cross-verified, error-budgeted benchmark for two-dimensional electromagnetic scattering by obstacles with corners and cavities (Nystrom, FEM-PML, exact series)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DATA.md"]
+authors = [{name = "Suleyman Burak Celik"}]
+requires-python = ">=3.13"
+dependencies = ["numpy", "scipy", "h5py", "mpmath", "ngsolve", "netgen-mesher"]
+# Code: MIT. The JSON files of cylscat.benchmark (catalogues, splits, tables) are data under CC BY 4.0 (LICENSE-DATA.md).
+# Tested with Python 3.13.13 and the versions in requirements.txt (macOS arm64). The pinned numpy and scipy need Python >= 3.12;
+# Python 3.10 to 3.12 were not tested.
+
+[project.optional-dependencies]
+analysis = ["matplotlib"]
+baseline = ["torch"]
+
+[project.urls]
+Repository = "https://github.com/sburakc/cylindrical-scattering-benchmark"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"cylscat.benchmark" = ["*.json"]
