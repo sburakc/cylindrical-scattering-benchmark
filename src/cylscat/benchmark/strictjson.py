@@ -1,7 +1,7 @@
 """Strict (standard) JSON writing and checking.
 
 NaN and ±Infinity are not JSON (RFC 8259); Python's `json` module writes and reads them by default, but `JSON.parse` and strict readers
-(CPC / Zenodo tools) reject the file. Rule:
+(for example archive tools) reject the file. Rule:
 
   * A quantity that is not applicable or not measured is written as `null` in JSON (example: `indicators.endpoints` for a shape without corners; `delta.cross` for a Tier 2 case).
     HDF5 counterpart: the numeric attribute is NOT WRITTEN (no NaN is written); `null` in attributes that carry JSON text.

@@ -16,7 +16,7 @@ Conventions:
     x axis; percent of the reference peak (|Delta|/max|ref|), log axis 0.001 % . 0.1 % . 10 %; the strip carries its own legend.
   - Greyscale print: the CIE L* values of the colours are checked by script; two colours with Delta L* < 10 are told apart only by
     line pattern or marker.
-  - Text width 13.7 cm = 390 pt (elsarticle preprint 12pt, a4). CPC journal layout: single column about 90 mm,
+  - Text width 13.7 cm = 390 pt (elsarticle preprint 12pt, a4). Journal layout: single column about 90 mm,
     double column about 190 mm.
   - Tier colours tier0/tier1/tier2: from the Okabe-Ito set (colour-blind safe), with L* differences >= 20; each tier also has its
     own marker (tier0 square, tier1 circle, tier2 triangle). The L* values are computed in this file (`lstar`), not typed in.

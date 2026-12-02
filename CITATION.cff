@@ -21,6 +21,5 @@ preferred-citation:
   authors:
     - family-names: "Celik"
       given-names: "Suleyman Burak"
-  title: "cylscat: a cross-verified, error-budgeted benchmark for two-dimensional electromagnetic scattering by obstacles with corners and cavities"
-  journal: "Computer Physics Communications"
+  title: "Optical theorem and reciprocity residuals understate the error of boundary integral and finite element scattering solutions: a calibrated two-solver error budget for obstacles with corners and cavities"
   status: submitted
